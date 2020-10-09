@@ -1,1 +1,8 @@
-**Robot Operations Modes**
+## **Robot Operations Modes**
+...
+
+### **Manual/Jog Mode**
+...
+
+### **Automatic/ROS Control Mode**
+...
