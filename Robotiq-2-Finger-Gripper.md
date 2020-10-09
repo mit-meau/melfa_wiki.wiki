@@ -54,7 +54,7 @@ Then check close and open by sending "c" and "o".
 
 
 More details can be found 
-[here](http://wiki.ros.org/robotiq/Tutorials/Control%20of%20an%20S-Model%20Gripper%20using%20the%20Modbus%20TCP%20Protocol)
+[here](http://wiki.ros.org/robotiq/Tutorials/Control%20of%20a%202-Finger%20Gripper%20using%20the%20Modbus%20RTU%20protocol%20%28ros%20kinetic%20and%20newer%20releases%29)
 
 # Getting help
 The serial number of our gripper is: ?????. 
