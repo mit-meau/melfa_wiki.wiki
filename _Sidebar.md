@@ -1,6 +1,6 @@
 **HardWare**
 
-[Melfa Assista Cobot]()
+[Melfa Assista Cobot](https://github.com/mit-meau/melfa_wiki/wiki/Melfa-Assista-Cobot)
 
 [Robotiq 2-finger gripper](https://github.com/mit-meau/melfa_wiki/wiki/Robotiq-2-Finger-Gripper)
 
