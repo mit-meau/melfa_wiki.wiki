@@ -12,6 +12,8 @@
 
 **Networking and Architecture**
 
-[Architecture]()
+[System Architecture]()
+
+[Robot Control Architecture]()
 
 [IP Settings]()
