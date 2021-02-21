@@ -1,6 +1,0 @@
-## **IPs for MELFA Assista System**
-
-Robot: 192.168.0.20  
-Gripper: 192.168.0.11  
-ROS Robot Control PC: 192.168.0.12
-IMU Sensor Laptop: 192.168.0.13  
