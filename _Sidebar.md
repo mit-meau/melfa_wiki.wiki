@@ -12,6 +12,6 @@
 
 **Networking and Architecture**
 
-[System Architecture & IPs]()
+[System Architecture & IPs](https://github.com/mit-meau/melfa_wiki/wiki/System-Architecture-&-IPs)
 
 [Robot Control Architecture]()
