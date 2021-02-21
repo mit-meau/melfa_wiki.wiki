@@ -1,7 +1,7 @@
-## **System Architecture**
+### **System Architecture**
 
 
-## **IPs for MELFA Assista System**
+### **IPs for MELFA Assista System**
 
 Robot: 192.168.0.20  
 Gripper: 192.168.0.11  
