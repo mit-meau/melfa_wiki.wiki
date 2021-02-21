@@ -16,4 +16,4 @@
 
 [Robot Control Architecture]()
 
-[IP Settings]()
+[IP Settings](https://github.com/mit-meau/melfa_wiki/wiki/IP-Settings)
