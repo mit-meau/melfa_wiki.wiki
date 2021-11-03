@@ -5,5 +5,6 @@
 
 Robot: 192.168.0.20  
 Gripper: 192.168.0.11  
-ROS Robot Control PC: 192.168.0.12  
-Xsens MVN Motion Capture PC: 192.168.0.13  
+ROS Robot Control PC (Ubuntu 18 -- should move to 20): 192.168.0.12  
+Xsens MVN Motion Capture PC (Windows 10): 192.168.0.13
+Perception PC (Ubuntu 20): 192.168.0.13  
