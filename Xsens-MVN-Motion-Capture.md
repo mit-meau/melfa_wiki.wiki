@@ -1,0 +1,1 @@
+To communicate between the Xsens MVN Motion Capture and ROS we have to perform the following steps. 
