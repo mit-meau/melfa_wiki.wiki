@@ -6,7 +6,7 @@
 
 [Azure Kinect DK]()
 
-[XsensDOT IMU Sensors]()
+[Xsens MVN Motion Capture]()
 
 [Voice Interface]()
 
